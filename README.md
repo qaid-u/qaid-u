@@ -1,5 +1,8 @@
 <h1 align="center">Hi 👋, I'm Muhammad Qaid Uqail</h1>
 <h3 align="center">Full-stack & AI-integrated app developer · IT (Hons) student @ UTHM 🇲🇾</h3>
+<p align="center">
+  <a href="https://github.com/qaid-u"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8E75B2&center=true&vCenter=true&width=620&lines=Full-stack+%26+AI-integrated+app+developer;Building+PENJAGA+for+the+Johor+State+Secretary;Flutter+%C2%B7+React+%C2%B7+Node+%C2%B7+Python;Open+to+internships+%26+collaborations" alt="Typing intro"/></a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-qaid-uqail-bin-khairul-anuar-349a941a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -59,15 +62,117 @@
 
 ---
 
-### 🚀 Featured projects
+### 🚀 Projects, ranked most → least impressive
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**PENJAGA**](https://github.com/qaid-u/penjaga-security-operations-management) | Security ops platform: incident reporting, shift scheduling, local NLP risk scoring & alerts | React · Express · PostgreSQL · NLP |
-| [**ResumeMatch AI**](https://github.com/qaid-u/ResumeMatchAI) | Resume-to-job matching with hybrid NLP scoring | Python · SpaCy · Gemini · MongoDB · Streamlit |
-| [**UTHM CampusTrade**](https://github.com/qaid-u/UTHM-CampusTrade-A-Structured-and-Trust-Driven-Campus-Transaction-System) | Trusted campus marketplace with chat & meetup maps | Flutter · Firebase · Google Maps |
-| [**i-Qada'**](https://github.com/qaid-u/i-Qada) | Tracks and calculates missed prayers — Silver Award FYP | Flutter |
-| [**Authentico**](https://github.com/qaid-u/authentico-Social-Media-Flutter-Application) | Social media app | Flutter · Firebase |
+<sub>👆 Click a project to expand it. Top three are open by default.</sub>
+
+<details open>
+<summary><b>1. PENJAGA</b> — 🏛️ real client · flagship</summary>
+<br/>
+
+AI-assisted security operations platform for the Johor State Secretary's Office: incident reporting, guard shift scheduling, follow-up actions, a 3D building command centre, and **local NLP risk scoring** (Multinomial Naive Bayes + contextual rules) on every report.
+
+**Stack:** React · Vite · Tailwind · Express · PostgreSQL · JWT
+
+[🔴 Live frontend preview](https://penjaga-security-preview.vercel.app) · [📂 Source code](https://github.com/qaid-u/penjaga-security-operations-management)
+
+</details>
+
+<details open>
+<summary><b>2. ResumeMatch AI</b> — 🧠 hybrid NLP + LLM</summary>
+<br/>
+
+Matches resumes to job descriptions with hybrid NLP scoring (SpaCy + Hugging Face) and Gemini-generated feedback. Born from my back-end internship at ArchitWeb.
+
+**Stack:** Python · SpaCy · Gemini API · MongoDB · Streamlit
+
+[📂 Source code](https://github.com/qaid-u/ResumeMatchAI)
+
+</details>
+
+<details open>
+<summary><b>3. MyStyle AI (Private Closet)</b> — 👗 live demo · tested</summary>
+<br/>
+
+Outfit suggestions assembled strictly from clothes you already own. Installable PWA with Supabase auth and Gemini styling, covered by Vitest + Playwright. Click *Explore Demo Closet* on the landing page.
+
+**Stack:** Next.js 14 · TypeScript · Tailwind · Supabase · Gemini
+
+[🔴 Live demo](https://mystyle-ai-three.vercel.app/) · [📂 Source code](https://github.com/qaid-u/private-closet)
+
+</details>
+
+<details>
+<summary><b>4. GLYPH Studio</b> — ✳️ live demo · offline-ready</summary>
+<br/>
+
+Local-first ASCII art and animation editor: turn images into ASCII, effects and animations entirely in the browser, with on-device ML via ONNX Runtime Web.
+
+**Stack:** React 19 · TypeScript · Canvas 2D · ONNX Runtime Web · PWA
+
+[🔴 Live demo](https://glyph-studio-vercel.vercel.app) · [📂 Source code](https://github.com/qaid-u/GLYPH-Studio-ASCII-Art-Motion-Creator)
+
+</details>
+
+<details>
+<summary><b>5. SNAP//REALITY</b> — 🎥 creative / real-time</summary>
+<br/>
+
+Windows webcam studio with 20 GPU effects. Snap your fingers (MediaPipe) to switch reality, then broadcast to Zoom/Meet/Discord via OBS Virtual Camera.
+
+**Stack:** TypeScript · React · Three.js · MediaPipe · Electron · Python
+
+[📂 Source code](https://github.com/qaid-u/X_Snaps)
+
+</details>
+
+<details>
+<summary><b>6. UTHM CampusTrade</b> — 🛒 full mobile app</summary>
+<br/>
+
+Trusted campus marketplace for UTHM students: verified users, real-time chat, transaction tracking and Google Maps meetup spots.
+
+**Stack:** Flutter · Firebase · Provider · Google Maps
+
+[📂 Source code](https://github.com/qaid-u/UTHM-CampusTrade-A-Structured-and-Trust-Driven-Campus-Transaction-System)
+
+</details>
+
+<details>
+<summary><b>7. i-Qada'</b> — 🏅 Silver Award FYP</summary>
+<br/>
+
+Tracks and calculates missed prayers (qada') so users can plan their make-up prayers.
+
+**Stack:** Flutter
+
+[📂 Source code](https://github.com/qaid-u/i-Qada)
+
+</details>
+
+<details>
+<summary><b>8. Authentico</b> — 💬 social app</summary>
+<br/>
+
+Social media app for connecting, sharing moments and real-time interaction.
+
+**Stack:** Flutter · Firebase
+
+[📂 Source code](https://github.com/qaid-u/authentico-Social-Media-Flutter-Application)
+
+</details>
+
+<details>
+<summary><b>9. Food Ordering System</b> — 🍔 early C++ project</summary>
+<br/>
+
+Console-based food ordering system, one of my first projects.
+
+**Stack:** C++
+
+[📂 Source code](https://github.com/qaid-u/Food-Ordering-System-in-C-)
+
+</details>
 
 ---
 
@@ -80,6 +185,14 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=qaid-u&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+---
+
+### 📈 Contribution activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=qaid-u&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
 </p>
 
 ---
