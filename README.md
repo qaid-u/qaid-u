@@ -79,7 +79,31 @@ AI-assisted security operations platform for the Johor State Secretary's Office:
 </details>
 
 <details open>
-<summary><b>2. ResumeMatch AI</b> — 🧠 hybrid NLP + LLM</summary>
+<summary><b>2. RumahMampu</b> — 🏘️ data engineering · in progress</summary>
+<br/>
+
+Asks whether resale homes in Kuala Lumpur, Putrajaya and Selangor are still affordable once the cost of getting to work is counted. A pipeline over OpenDOSM income and NAPIC sales data (Hulu Langat pilot so far) feeds a map-based website, which currently shows synthetic sample figures.
+
+**Stack:** Python · DuckDB · React · TypeScript · MapLibre
+
+🔒 Private repository
+
+</details>
+
+<details open>
+<summary><b>3. IT Service Insights</b> — 📊 analytics + AI evaluation</summary>
+<br/>
+
+Tests whether a dashboard, a forecast and an AI assistant report IT helpdesk data **correctly**, using synthetic data with planted patterns. The forecast averaged 8.8% error against 16.6% for a simple baseline on that data.
+
+**Stack:** Python · Power BI · LLM evaluation
+
+🔒 Private repository
+
+</details>
+
+<details>
+<summary><b>4. ResumeMatch AI</b> — 🧠 hybrid NLP + LLM</summary>
 <br/>
 
 Matches resumes to job descriptions with hybrid NLP scoring (SpaCy + Hugging Face) and Gemini-generated feedback. Born from my back-end internship at ArchitWeb.
@@ -90,8 +114,8 @@ Matches resumes to job descriptions with hybrid NLP scoring (SpaCy + Hugging Fac
 
 </details>
 
-<details open>
-<summary><b>3. MyStyle AI (Private Closet)</b> — 👗 live demo · tested</summary>
+<details>
+<summary><b>5. MyStyle AI (Private Closet)</b> — 👗 live demo · tested</summary>
 <br/>
 
 Outfit suggestions assembled strictly from clothes you already own. Installable PWA with Supabase auth and Gemini styling, covered by Vitest + Playwright. Click *Explore Demo Closet* on the landing page.
@@ -103,7 +127,7 @@ Outfit suggestions assembled strictly from clothes you already own. Installable 
 </details>
 
 <details>
-<summary><b>4. GLYPH Studio</b> — ✳️ live demo · offline-ready</summary>
+<summary><b>6. GLYPH Studio</b> — ✳️ live demo · offline-ready</summary>
 <br/>
 
 Local-first ASCII art and animation editor: turn images into ASCII, effects and animations entirely in the browser, with on-device ML via ONNX Runtime Web.
@@ -115,7 +139,7 @@ Local-first ASCII art and animation editor: turn images into ASCII, effects and 
 </details>
 
 <details>
-<summary><b>5. SNAP//REALITY</b> — 🎥 creative / real-time</summary>
+<summary><b>7. SNAP//REALITY</b> — 🎥 creative / real-time</summary>
 <br/>
 
 Windows webcam studio with 20 GPU effects. Snap your fingers (MediaPipe) to switch reality, then broadcast to Zoom/Meet/Discord via OBS Virtual Camera.
@@ -127,7 +151,19 @@ Windows webcam studio with 20 GPU effects. Snap your fingers (MediaPipe) to swit
 </details>
 
 <details>
-<summary><b>6. UTHM CampusTrade</b> — 🛒 full mobile app</summary>
+<summary><b>8. ReComp</b> — 🥗 food-logging PWA · in progress</summary>
+<br/>
+
+Personal food-logging app: daily targets, meal drafts from a description or photo, weight tracking, streaks and badges. Totals are computed by code, never taken from the AI.
+
+**Stack:** React · TypeScript · Tailwind · FastAPI · Supabase Postgres · Gemini
+
+🔒 Private repository
+
+</details>
+
+<details>
+<summary><b>9. UTHM CampusTrade</b> — 🛒 full mobile app</summary>
 <br/>
 
 Trusted campus marketplace for UTHM students: verified users, real-time chat, transaction tracking and Google Maps meetup spots.
@@ -139,7 +175,7 @@ Trusted campus marketplace for UTHM students: verified users, real-time chat, tr
 </details>
 
 <details>
-<summary><b>7. i-Qada'</b> — 🏅 Silver Award FYP</summary>
+<summary><b>10. i-Qada'</b> — 🏅 Silver Award FYP</summary>
 <br/>
 
 Tracks and calculates missed prayers (qada') so users can plan their make-up prayers.
@@ -151,7 +187,7 @@ Tracks and calculates missed prayers (qada') so users can plan their make-up pra
 </details>
 
 <details>
-<summary><b>8. Authentico</b> — 💬 social app</summary>
+<summary><b>11. Authentico</b> — 💬 social app</summary>
 <br/>
 
 Social media app for connecting, sharing moments and real-time interaction.
@@ -163,7 +199,7 @@ Social media app for connecting, sharing moments and real-time interaction.
 </details>
 
 <details>
-<summary><b>9. Food Ordering System</b> — 🍔 early C++ project</summary>
+<summary><b>12. Food Ordering System</b> — 🍔 early C++ project</summary>
 <br/>
 
 Console-based food ordering system, one of my first projects.
