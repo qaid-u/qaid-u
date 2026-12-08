@@ -225,12 +225,4 @@ Console-based food ordering system, one of my first projects.
 
 ---
 
-### 📈 Contribution activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=qaid-u&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
-</p>
-
----
-
 <p align="center"><i>Open to internships & collaborations — reach me on <a href="https://www.linkedin.com/in/muhammad-qaid-uqail-bin-khairul-anuar-349a941a0/">LinkedIn</a>.</i></p>
