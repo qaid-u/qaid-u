@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+<title id="title">Red spider lily animated preview</title>
+<desc id="desc">A red spider lily blooms and sways against a dark background.</desc>
+<defs>
+  <radialGradient id="bg"><stop stop-color="#241015"/><stop offset="1" stop-color="#080609"/></radialGradient>
+  <linearGradient id="petal" x2="0" y2="1"><stop stop-color="#ffb09a"/><stop offset=".45" stop-color="#ef293f"/><stop offset="1" stop-color="#84152d"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="720" height="300" rx="18" fill="url(#bg)"/>
+<g transform="translate(360 146)" fill="none" stroke-linecap="round">
+  <path d="M0 30 C-2 92 8 145 0 178" stroke="#52744a" stroke-width="4"/>
+  <path d="M0 155 C-68 122 -120 143 -160 178 C-104 165 -47 179 0 167" fill="#233b2a" stroke="#52744a" stroke-width="2"/>
+  <path d="M2 168 C66 128 123 140 170 169 C112 160 58 178 2 181" fill="#1d3426" stroke="#496442" stroke-width="2"/>
+  <g filter="url(#glow)" stroke="url(#petal)" stroke-width="5">
+    <g id="bloom">
+      <path d="M0 0 C-32 -26 -85 -70 -105 -121 C-80 -108 -55 -80 -39 -52 C-22 -25 -11 -10 0 0"/>
+      <path d="M0 0 C-15 -42 -38 -99 -27 -151 C-9 -122 -1 -85 2 -55 C5 -27 4 -11 0 0"/>
+      <path d="M0 0 C10 -39 26 -104 65 -139 C58 -103 40 -72 23 -47 C8 -24 3 -9 0 0"/>
+      <path d="M0 0 C33 -28 83 -72 132 -77 C109 -49 76 -33 47 -20 C22 -9 8 -3 0 0"/>
+      <path d="M0 0 C41 -5 113 -16 153 10 C119 23 80 18 49 11 C22 5 8 2 0 0"/>
+      <path d="M0 0 C35 17 91 43 110 89 C79 73 54 48 33 28 C15 12 5 5 0 0"/>
+      <path d="M0 0 C14 33 34 89 13 131 C-1 99 -2 66 -2 40 C-2 18 -1 6 0 0"/>
+      <path d="M0 0 C-12 36 -31 94 -72 112 C-62 78 -43 49 -26 27 C-11 10 -4 3 0 0"/>
+      <path d="M0 0 C-34 15 -91 40 -133 18 C-100 2 -64 -2 -37 -2 C-16 -2 -5 -1 0 0"/>
+    </g>
+  </g>
+  <g stroke="#ffb547" stroke-width="2" filter="url(#glow)">
+    <path d="M0 2 Q-25 -42 -68 -66"/><path d="M0 2 Q-5 -53 -25 -98"/><path d="M0 2 Q30 -44 75 -72"/><path d="M0 2 Q55 -14 101 -18"/><path d="M0 2 Q43 24 73 61"/><path d="M0 2 Q8 50 13 87"/>
+  </g>
+  <g fill="#ffc45c"><circle cx="-68" cy="-66" r="4"/><circle cx="-25" cy="-98" r="4"/><circle cx="75" cy="-72" r="4"/><circle cx="101" cy="-18" r="4"/><circle cx="73" cy="61" r="4"/><circle cx="13" cy="87" r="4"/></g>
+  <animateTransform attributeName="transform" type="rotate" values="-2 0 0;2 0 0;-2 0 0" dur="6s" repeatCount="indefinite"/>
+</g>
+<text x="40" y="52" fill="#ffe8e2" font-family="Georgia,serif" font-size="23">Red Spider Lily</text>
+<text x="40" y="76" fill="#ba9999" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">POINT-LINE STUDY · INTERACTIVE ART</text>
+<text x="680" y="270" fill="#8f7277" font-family="Arial,sans-serif" font-size="10" text-anchor="end">VIEW LIVE ↗</text>
+</svg>
