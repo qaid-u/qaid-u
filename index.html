@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#080609">
 <meta name="description" content="An interactive, pointer-reactive red spider lily by Muhammad Qaid Uqail.">
 <style>
-  html,body{margin:0;min-height:100%;background:#080609;overflow:hidden;color:#fff;font-family:Inter,ui-sans-serif,system-ui,sans-serif}\n  :root{color-scheme:dark}\n  .controls{position:fixed;right:clamp(16px,4vw,48px);top:clamp(16px,4vh,38px);z-index:3}\n  .controls button{border:1px solid #9c3947;background:#180b10;color:#f4d8dc;border-radius:999px;padding:10px 15px;font:600 12px ui-sans-serif,system-ui;letter-spacing:.05em;cursor:pointer}\n  .controls button:hover{background:#35121b;border-color:#f04452}\n  .ascii{display:none;position:fixed;inset:0;z-index:2;margin:0;padding:12vh 2vw 8vh;box-sizing:border-box;overflow:hidden;background:#080609;color:#ff5967;font:clamp(4px,.68vw,10px)/1.05 ui-monospace,Consolas,monospace;white-space:pre;text-align:center}\n  body.ascii-mode canvas{opacity:0}\n  body.ascii-mode .ascii{display:block}
+  html,body{margin:0;min-height:100%;background:#0D1117;overflow:hidden;color:#fff;font-family:Inter,ui-sans-serif,system-ui,sans-serif}\n  :root{color-scheme:dark}\n  .controls{position:fixed;right:clamp(16px,4vw,48px);top:clamp(16px,4vh,38px);z-index:3}\n  .controls button{border:1px solid #9c3947;background:#180b10;color:#f4d8dc;border-radius:999px;padding:10px 15px;font:600 12px ui-sans-serif,system-ui;letter-spacing:.05em;cursor:pointer}\n  .controls button:hover{background:#35121b;border-color:#f04452}\n  .ascii{display:none;position:fixed;inset:0;z-index:2;margin:0;padding:12vh 2vw 8vh;box-sizing:border-box;overflow:hidden;background:#0D1117;color:#ff5967;font:clamp(4px,.68vw,10px)/1.05 ui-monospace,Consolas,monospace;white-space:pre;text-align:center}\n  body.ascii-mode canvas{opacity:0}\n  body.ascii-mode .ascii{display:block}
   canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
   .caption{position:fixed;left:clamp(20px,5vw,64px);bottom:clamp(22px,5vh,56px);z-index:1;pointer-events:none;text-shadow:0 2px 18px #000}
   .caption h1{font:500 clamp(24px,4vw,42px)/1.1 Georgia,serif;margin:0 0 8px;letter-spacing:.02em}
@@ -343,7 +343,7 @@ function frameLoop(now) {
   const R = [cy, sx * sy, -cx * sy, 0, cx, sx, sy, -sx * cy, cx * cy];
   const asp = cv.width / cv.height;
   gl.depthMask(true);   // must be on, or the depth buffer is never cleared
-  gl.clearColor(0, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  gl.clearColor(13 / 255, 17 / 255, 23 / 255, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
   gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL);
   gl.uniformMatrix3fv(U.uR, false, R);
   gl.uniform1f(U.uT, t); gl.uniform1f(U.uAsp, asp);
