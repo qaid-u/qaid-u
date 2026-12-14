@@ -292,6 +292,14 @@ void main(){
   float s = aSF.x, tip = aSF.y;
   vec3 p = aPos;
   p += 0.045 * flow(p, uT);                                   // slow breathing wobble
+  float gustTime = mod(uT, 8.0);
+  float gust = exp(-pow((gustTime - 2.4) / 0.85, 2.0))
+             + 0.72 * exp(-pow((gustTime - 5.8) / 1.15, 2.0));
+  float height = smoothstep(-2.35, 0.25, p.y);
+  float windWave = 0.72 + 0.28 * sin(p.y * 1.35 - uT * 1.55 + p.x * 0.45);
+  vec3 eddy = flow(p * 1.15 + vec3(2.3, 0.0, 1.7), uT * 0.8);
+  p.x += height * windWave * (0.24 * gust + 0.035 * eddy.x);
+  p.z += height * (0.07 * gust * sin(p.y * 0.8 - uT) + 0.025 * eddy.z);
   p += 0.012 * flow(p*3.7 + 4.0, uT*1.9);                     // finer ripple over the surface
   p += 0.0035 * vec3(sin(uT*2.3 + s*90.0), cos(uT*2.9 + s*70.0), sin(uT*1.7 + s*50.0));  // grain shimmer
   vec3 hv = aVec * uHair * (0.7 + 0.5*sin(uT*1.4 + s*40.0));
