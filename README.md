@@ -62,9 +62,27 @@
 
 ---
 
-### 🚀 Projects, ranked most → least impressive
+### 🚀 Featured projects
 
-<sub>👆 Click a project to expand it. Top three are open by default.</sub>
+<p align="center">
+  <a href="#penjaga">🏛️ PENJAGA</a> ·
+  <a href="#glyph-studio">✳️ GLYPH Studio</a> ·
+  <a href="#mystyle-ai-private-closet">👗 MyStyle AI</a> ·
+  <a href="#resume-match-ai">🧠 ResumeMatch AI</a> ·
+  <a href="#all-projects">Browse all projects ↓</a>
+</p>
+
+<p align="center">
+  <a href="https://penjaga-security-preview.vercel.app"><img src="https://img.shields.io/badge/Explore-PENJAGA%20Preview-7c3aed?style=for-the-badge" alt="Explore PENJAGA preview"/></a>
+  <a href="https://glyph-studio-vercel.vercel.app"><img src="https://img.shields.io/badge/Try-GLYPH%20Studio-0891b2?style=for-the-badge" alt="Try GLYPH Studio"/></a>
+  <a href="https://mystyle-ai-three.vercel.app/"><img src="https://img.shields.io/badge/Try-MyStyle%20AI-059669?style=for-the-badge" alt="Try MyStyle AI"/></a>
+</p>
+
+<sub>Choose a featured project to jump to its live demo or source. Expand the project entries below for details.</sub>
+
+### 🚀 All projects
+
+<a id="all-projects"></a>
 
 <details open>
 <summary><b>1. PENJAGA</b> — 🏛️ real client · flagship</summary>
