@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#080609">
 <meta name="description" content="An interactive, pointer-reactive red spider lily by Muhammad Qaid Uqail.">
 <style>
-  html,body{margin:0;min-height:100%;background:#080609;overflow:hidden;color:#fff;font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+  html,body{margin:0;min-height:100%;background:#080609;overflow:hidden;color:#fff;font-family:Inter,ui-sans-serif,system-ui,sans-serif}\n  :root{color-scheme:dark}\n  .controls{position:fixed;right:clamp(16px,4vw,48px);top:clamp(16px,4vh,38px);z-index:3}\n  .controls button{border:1px solid #9c3947;background:#180b10;color:#f4d8dc;border-radius:999px;padding:10px 15px;font:600 12px ui-sans-serif,system-ui;letter-spacing:.05em;cursor:pointer}\n  .controls button:hover{background:#35121b;border-color:#f04452}\n  .ascii{display:none;position:fixed;inset:0;z-index:2;margin:0;padding:12vh 2vw 8vh;box-sizing:border-box;overflow:hidden;background:#080609;color:#ff5967;font:clamp(4px,.68vw,10px)/1.05 ui-monospace,Consolas,monospace;white-space:pre;text-align:center}\n  body.ascii-mode canvas{opacity:0}\n  body.ascii-mode .ascii{display:block}
   canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
   .caption{position:fixed;left:clamp(20px,5vw,64px);bottom:clamp(22px,5vh,56px);z-index:1;pointer-events:none;text-shadow:0 2px 18px #000}
   .caption h1{font:500 clamp(24px,4vw,42px)/1.1 Georgia,serif;margin:0 0 8px;letter-spacing:.02em}
@@ -17,7 +17,7 @@
 </style>
 </head>
 <body>
-<canvas id="gl" aria-label="Interactive point-cloud red spider lily. Move your pointer to turn the flower."></canvas>\n<div class="caption"><h1>Red Spider Lily</h1><p>POINT-LINE STUDY · MOVE YOUR POINTER</p></div><div class="hint">Move to explore · Space to pause</div>
+<canvas id="gl" aria-label="Interactive point-cloud red spider lily. Move your pointer to turn the flower."></canvas>\n<pre class="ascii" id="ascii" aria-label="ASCII rendering of the red spider lily"></pre>\n<div class="controls"><button id="mode" type="button" aria-pressed="false">Switch to ASCII</button></div>\n<div class="caption"><h1>Red Spider Lily</h1><p>A red spider lily, rendered as living points.</p></div><div class="hint">Move to explore · Space to pause</div>
 <script>
 
 const TAU = Math.PI * 2;
@@ -331,7 +331,7 @@ addEventListener('resize', resize); resize();
 
 const mouse = { x: 0, y: 0, tx: 0, ty: 0 };
 addEventListener('pointermove', e => { mouse.tx = e.clientX / W * 2 - 1; mouse.ty = e.clientY / H * 2 - 1; });\naddEventListener('pointerleave', () => { mouse.tx = 0; mouse.ty = 0; });
-let paused = false, t = 0, last = performance.now();
+let paused = false, t = 0, last = performance.now();\nconst modeButton = document.getElementById('mode');\nconst ascii = document.getElementById('ascii');\nlet asciiLast = 0;\nmodeButton.addEventListener('click', () => {\n  const enabled = document.body.classList.toggle('ascii-mode');\n  modeButton.textContent = enabled ? 'Switch to point cloud' : 'Switch to ASCII';\n  modeButton.setAttribute('aria-pressed', String(enabled));\n});\nfunction renderAscii(now) {\n  if (!document.body.classList.contains('ascii-mode') || now - asciiLast < 120) return;\n  asciiLast = now;\n  const cols = Math.max(64, Math.min(128, Math.floor(W / 9)));\n  const rows = Math.max(28, Math.min(64, Math.floor(H / 13)));\n  const pixels = new Uint8Array(cv.width * cv.height * 4);\n  gl.readPixels(0, 0, cv.width, cv.height, gl.RGBA, gl.UNSIGNED_BYTE, pixels);\n  const ramp = '  .,:;irsXA253hMHGS#9B&@';\n  const lines = [];\n  for (let row = 0; row < rows; row++) {\n    const py = Math.min(cv.height - 1, Math.floor((row + .5) * cv.height / rows));\n    let line = '';\n    for (let col = 0; col < cols; col++) {\n      const px = Math.min(cv.width - 1, Math.floor((col + .5) * cv.width / cols));\n      const i = (py * cv.width + px) * 4;\n      const light = (pixels[i] * .24 + pixels[i + 1] * .68 + pixels[i + 2] * .08) / 255;\n      line += ramp[Math.round(light * (ramp.length - 1))];\n    }\n    lines.push(line);\n  }\n  ascii.textContent = lines.join('\\n');\n}
 addEventListener('keydown', e => { if (e.key === ' ') { paused = !paused; e.preventDefault(); } });
 
 function frameLoop(now) {
@@ -360,7 +360,7 @@ function frameLoop(now) {
   bind(B.conn); gl.drawArrays(gl.LINES, 0, B.conn.n);
   gl.uniform1f(U.uAlpha, 0.7); gl.uniform1f(U.uBias, 0.004);
   bind(B.hair); gl.drawArrays(gl.LINES, 0, B.hair.n);
-  requestAnimationFrame(frameLoop);
+  renderAscii(now);\n  requestAnimationFrame(frameLoop);
 }
 requestAnimationFrame(frameLoop);
 </script>
