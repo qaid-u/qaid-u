@@ -12,7 +12,15 @@
 
 ---
 
-🌺 Animated preview<p align="center"><img src="https://raw.githubusercontent.com/qaid-u/qaid-u/main/red-spider-lily-preview.svg" alt="Animated point-cloud rendering of the original red spider lily artwork" width="720"/></p> 🧑‍💻 About me
+### 🌺 A red spider lily, rendered as living points
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/qaid-u/qaid-u/main/red-spider-lily-preview.svg" alt="Animated point-cloud rendering of the original red spider lily artwork" width="720"/>
+</p>
+
+<sub style="color:#b84050">A crimson point-cloud flower with a slow petal glow and softly pulsing pollen.</sub>
+
+### 🧑‍💻 About me
 
 - 🎓 Bachelor of IT (Hons) at **Universiti Tun Hussein Onn Malaysia** — CGPA **3.81**
 - 🔭 Currently building **PENJAGA**, an AI-assisted security operations platform for the Johor State Secretary's Office
