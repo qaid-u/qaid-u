@@ -12,7 +12,7 @@
 
 ---
 
-\n### 🌺 Animated preview\n\n<p align="center"><a href="https://qaid-u.github.io/"><img src="https://raw.githubusercontent.com/qaid-u/qaid-u/main/red-spider-lily-preview.svg" alt="Animated red spider lily. Click to open the interactive artwork." width="720"/></a></p>\n\n### 🧑‍💻 About me
+\n### 🌺 Animated preview\n\n<p align="center"><img src="https://raw.githubusercontent.com/qaid-u/qaid-u/main/red-spider-lily-preview.svg" alt="Animated red spider lily preview" width="720"/></p>\n\n### 🧑‍💻 About me
 
 - 🎓 Bachelor of IT (Hons) at **Universiti Tun Hussein Onn Malaysia** — CGPA **3.81**
 - 🔭 Currently building **PENJAGA**, an AI-assisted security operations platform for the Johor State Secretary's Office
