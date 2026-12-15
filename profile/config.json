@@ -1,0 +1,208 @@
+{
+  "username": "qaid-u",
+  "shortName": "QAID",
+  "name": "Muhammad Qaid Uqail",
+  "role": "Full-stack & AI-integrated app developer",
+  "location": "UTHM  /  Malaysia",
+  "study": "IT (Hons) student",
+  "status": "Open to internships & collaborations",
+  "portrait": [
+    "                                        ",
+    "                                        ",
+    "                  ##                    ",
+    "                @@###                   ",
+    "              #@@@@@@@ ####             ",
+    "             ###@@@@@@@@####            ",
+    "            ##@@@#@@@@@@@@@@@           ",
+    "           @@@@@##@####@@@@@@@          ",
+    "          @@@@@##%%**+**%#@@@@          ",
+    "         #@@@##%*++======+%@@@#         ",
+    "         @@@#%**+=======:==%@@#         ",
+    "        #@@##*+*======::::==#@##        ",
+    "        #@@#%++*++=====:::==*@##        ",
+    "       ##@@#*++*=+======::==+%##        ",
+    "       @#@##*+++=======:::==+%#@%       ",
+    "       @@@#%*==+=======:::==+%#@#       ",
+    "       @@##%*+=+=======::::=+%@@#       ",
+    "       @@#%%*%%%*+++++++++++*%@@##      ",
+    "       @@#**++*%#%*++*%%#%%***##@       ",
+    "       @@%+**++*%%*+*%%%**++++#@@       ",
+    "       *%*+*%%@#%*+=+*%%%***+=#@#       ",
+    "       *++=++*%%*+=:=*%%@#%%+=%%%       ",
+    "      *+++====++===::=+***+===+*%       ",
+    "       =++=========::===+==::=+*%       ",
+    "       =++=========::=========++        ",
+    "       =++===::====::===:=====+*        ",
+    "       +=+==:::==+++++==:::===+*        ",
+    "        ++======+%%**%+==:=====         ",
+    "         *======+**%*%+:======+         ",
+    "          +========+=========*          ",
+    "          +++=============+==           ",
+    "          *++++++**+**+++++=+           ",
+    "           *++*%%%%%%%%%++++*           ",
+    "           %*****+***++**++*            ",
+    "           %%***%%*********             ",
+    "          @%%%**%%%%%%%**%%             ",
+    "         @@**%%*********%%*@            ",
+    "        @@@*+%%%*******%%+%@#           ",
+    "       @@@#*+*%%%%##%%%%*+#@#           ",
+    "       @@@#+*+*%%#####%*++#@##          "
+  ],
+  "flower": {
+    "file": "red-spider-lily-preview.svg",
+    "title": "A red spider lily, rendered as living points",
+    "caption": "A crimson point-cloud flower with a slow petal glow and softly pulsing pollen."
+  },
+  "about": [
+    [
+      "Now",
+      "Build PENJAGA for the Johor State Secretary’s Office"
+    ],
+    [
+      "Dec 2026",
+      "Give my point-cloud spider lily a wind-driven sway"
+    ],
+    [
+      "Nov 2026",
+      "Start ReComp to track meals and daily targets"
+    ],
+    [
+      "Nov 2024",
+      "Match résumés to jobs with NLP at ArchitWeb"
+    ],
+    [
+      "Oct 2023",
+      "Build a food ordering system in C++"
+    ]
+  ],
+  "background": "- 🎓 Bachelor of IT (Hons) at **Universiti Tun Hussein Onn Malaysia** — CGPA **3.81**\n- 🔭 Currently building **PENJAGA**, an AI-assisted security operations platform for the Johor State Secretary's Office\n- 🌟 Software Developer (Job on Campus) on **S.T.A.R.** — a Flutter + React talent & award readiness system with Gemini AI advising\n- 🛠️ Ex-Back End Developer Intern @ **ArchitWeb** — built **ResumeMatch AI** (SpaCy + Hugging Face + Gemini)\n- 👥 Member of **SelaDevs**, the UTHM developer collective\n- 📜 **CompTIA Data+** · **Azure Fundamentals** · SAS Viya ML · AWS Cendekiawan\n- 🏆 Silver @ IUIC 2026 (VERDARA) · Silver @ AIoTIE 2026 · Bronze @ Pitching with Alumni UTeM 2026",
+  "stack": [
+    "Dart",
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "PHP",
+    "SQL",
+    "Flutter",
+    "React",
+    "Node.js",
+    "Express",
+    "FastAPI",
+    "Laravel",
+    "GraphQL",
+    "Supabase",
+    "Firebase",
+    "Git"
+  ],
+  "more": [
+    "PostgreSQL",
+    "MongoDB",
+    "Azure",
+    "AWS",
+    "Gemini API",
+    "spaCy",
+    "Hugging Face",
+    "GitHub Actions",
+    "Postman",
+    "Claude Code"
+  ],
+  "projects": [
+    {
+      "name": "PENJAGA",
+      "repo": "penjaga-security-operations-management",
+      "description": "Security operations platform with role-based workflows, local NLP risk scoring and a 3D building command centre.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Express",
+        "PostgreSQL"
+      ],
+      "video": "profile/media/penjaga-demo.mp4",
+      "screens": "docs/academic/psm/evidence"
+    },
+    {
+      "name": "ContextForgeQ",
+      "repo": "ContextForgeQ",
+      "description": "Offline document workspace for local conversion, mapped review, OCR, block selection and portable export.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "PDF.js",
+        "Three.js"
+      ],
+      "video": "profile/media/contextforgeq-demo.mp4",
+      "screens": "outputs"
+    },
+    {
+      "name": "SNAP//REALITY",
+      "repo": "X_Snaps",
+      "description": "Switch between 20 GPU webcam effects with a finger snap and stream through OBS.",
+      "language": "Python",
+      "tags": [
+        "Three.js",
+        "MediaPipe",
+        "Electron"
+      ],
+      "video": "artifacts/SnapReality-Showcase.mp4",
+      "screens": "artifacts/stage2"
+    },
+    {
+      "name": "GLYPH Studio",
+      "repo": "GLYPH-Studio-ASCII-Art-Motion-Creator",
+      "description": "Local-first ASCII art and animation editor with browser-based effects, canvas tools and export workflows.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "ONNX Runtime",
+        "PWA"
+      ],
+      "video": "profile/media/glyph-studio-demo.mp4",
+      "screens": "docs"
+    },
+    {
+      "name": "ReComp",
+      "repo": "ReCompDaily",
+      "description": "Turn meal photos into editable food logs and track daily targets, weight and streaks.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "Gemini",
+        "PWA"
+      ],
+      "video": "docs/demo/recomp-demo.webm",
+      "screens": "docs/screenshots"
+    }
+  ],
+  "archive": [
+    "<details>\n<summary><b>1. PENJAGA</b> — 🏛️ real client · flagship</summary>\n<br/>\n\nAI-assisted security operations platform for the Johor State Secretary's Office: incident reporting, guard shift scheduling, follow-up actions, a 3D building command centre, and **local NLP risk scoring** (Multinomial Naive Bayes + contextual rules) on every report.\n\n**Stack:** React · Vite · Tailwind · Express · PostgreSQL · JWT\n\n[🔴 Live frontend preview](https://penjaga-security-preview.vercel.app) · [📂 Source code](https://github.com/qaid-u/penjaga-security-operations-management)\n\n</details>",
+    "<details>\n<summary><b>2. RumahMampu</b> — 🏘️ data engineering · in progress</summary>\n<br/>\n\nAsks whether resale homes in Kuala Lumpur, Putrajaya and Selangor are still affordable once the cost of getting to work is counted. A pipeline over OpenDOSM income and NAPIC sales data (Hulu Langat pilot so far) feeds a map-based website, which currently shows synthetic sample figures.\n\n**Stack:** Python · DuckDB · React · TypeScript · MapLibre\n\n🔒 Private repository\n\n</details>",
+    "<details>\n<summary><b>3. IT Service Insights</b> — 📊 analytics + AI evaluation</summary>\n<br/>\n\nTests whether a dashboard, a forecast and an AI assistant report IT helpdesk data **correctly**, using synthetic data with planted patterns. The forecast averaged 8.8% error against 16.6% for a simple baseline on that data.\n\n**Stack:** Python · Power BI · LLM evaluation\n\n🔒 Private repository\n\n</details>",
+    "<details>\n<summary><b>4. ResumeMatch AI</b> — 🧠 hybrid NLP + LLM</summary>\n<br/>\n\nMatches resumes to job descriptions with hybrid NLP scoring (SpaCy + Hugging Face) and Gemini-generated feedback. Born from my back-end internship at ArchitWeb.\n\n**Stack:** Python · SpaCy · Gemini API · MongoDB · Streamlit\n\n[📂 Source code](https://github.com/qaid-u/ResumeMatchAI)\n\n</details>",
+    "<details>\n<summary><b>5. MyStyle AI (Private Closet)</b> — 👗 live demo · tested</summary>\n<br/>\n\nOutfit suggestions assembled strictly from clothes you already own. Installable PWA with Supabase auth and Gemini styling, covered by Vitest + Playwright. Click *Explore Demo Closet* on the landing page.\n\n**Stack:** Next.js 14 · TypeScript · Tailwind · Supabase · Gemini\n\n[🔴 Live demo](https://mystyle-ai-three.vercel.app/) · [📂 Source code](https://github.com/qaid-u/private-closet)\n\n</details>",
+    "<details>\n<summary><b>6. GLYPH Studio</b> — ✳️ live demo · offline-ready</summary>\n<br/>\n\nLocal-first ASCII art and animation editor: turn images into ASCII, effects and animations entirely in the browser, with on-device ML via ONNX Runtime Web.\n\n**Stack:** React 19 · TypeScript · Canvas 2D · ONNX Runtime Web · PWA\n\n[🔴 Live demo](https://glyph-studio-vercel.vercel.app) · [📂 Source code](https://github.com/qaid-u/GLYPH-Studio-ASCII-Art-Motion-Creator)\n\n</details>",
+    "<details>\n<summary><b>7. SNAP//REALITY</b> — 🎥 creative / real-time</summary>\n<br/>\n\nWindows webcam studio with 20 GPU effects. Snap your fingers (MediaPipe) to switch reality, then broadcast to Zoom/Meet/Discord via OBS Virtual Camera.\n\n**Stack:** TypeScript · React · Three.js · MediaPipe · Electron · Python\n\n[📂 Source code](https://github.com/qaid-u/X_Snaps)\n\n</details>",
+    "<details>\n<summary><b>8. ReComp</b> — 🥗 food-logging PWA · in progress</summary>\n<br/>\n\nPersonal food-logging app: daily targets, meal drafts from a description or photo, weight tracking, streaks and badges. Totals are computed by code, never taken from the AI.\n\n**Stack:** React · TypeScript · Tailwind · FastAPI · Supabase Postgres · Gemini\n\n[📂 Source code](https://github.com/qaid-u/ReCompDaily)\n\n</details>",
+    "<details>\n<summary><b>9. UTHM CampusTrade</b> — 🛒 full mobile app</summary>\n<br/>\n\nTrusted campus marketplace for UTHM students: verified users, real-time chat, transaction tracking and Google Maps meetup spots.\n\n**Stack:** Flutter · Firebase · Provider · Google Maps\n\n[📂 Source code](https://github.com/qaid-u/UTHM-CampusTrade-A-Structured-and-Trust-Driven-Campus-Transaction-System)\n\n</details>",
+    "<details>\n<summary><b>10. i-Qada'</b> — 🏅 Silver Award FYP</summary>\n<br/>\n\nTracks and calculates missed prayers (qada') so users can plan their make-up prayers.\n\n**Stack:** Flutter\n\n[📂 Source code](https://github.com/qaid-u/i-Qada)\n\n</details>",
+    "<details>\n<summary><b>11. Authentico</b> — 💬 social app</summary>\n<br/>\n\nSocial media app for connecting, sharing moments and real-time interaction.\n\n**Stack:** Flutter · Firebase\n\n[📂 Source code](https://github.com/qaid-u/authentico-Social-Media-Flutter-Application)\n\n</details>",
+    "<details>\n<summary><b>12. Food Ordering System</b> — 🍔 early C++ project</summary>\n<br/>\n\nConsole-based food ordering system, one of my first projects.\n\n**Stack:** C++\n\n[📂 Source code](https://github.com/qaid-u/Food-Ordering-System-in-C-)\n\n</details>"
+  ],
+  "links": [
+    [
+      "GitHub",
+      "https://github.com/qaid-u"
+    ],
+    [
+      "LinkedIn",
+      "https://www.linkedin.com/in/muhammad-qaid-uqail-bin-khairul-anuar-349a941a0/"
+    ],
+    [
+      "Repositories",
+      "https://github.com/qaid-u?tab=repositories"
+    ],
+    [
+      "Stars",
+      "https://github.com/qaid-u?tab=stars"
+    ]
+  ]
+}

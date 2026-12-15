@@ -1,98 +1,36 @@
-<h1 align="center">Hi 👋, I'm Muhammad Qaid Uqail</h1>
-<h3 align="center">Full-stack & AI-integrated app developer · IT (Hons) student @ UTHM 🇲🇾</h3>
-<p align="center">
-  <a href="https://github.com/qaid-u"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8E75B2&center=true&vCenter=true&width=620&lines=Full-stack+%26+AI-integrated+app+developer;Building+PENJAGA+for+the+Johor+State+Secretary;Flutter+%C2%B7+React+%C2%B7+Node+%C2%B7+Python;Open+to+internships+%26+collaborations" alt="Typing intro"/></a>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="Muhammad Qaid Uqail · Full-stack &amp; AI-integrated app developer · IT (Hons) student · UTHM  /  Malaysia" width="100%"></picture></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-qaid-uqail-bin-khairul-anuar-349a941a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=qaid-u&style=for-the-badge&color=blueviolet&label=Profile+Views" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/qaid-u?style=for-the-badge&logo=github&label=Followers" alt="Followers"/>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="Now · Build PENJAGA for the Johor State Secretary’s Office / Dec 2026 · Give my point-cloud spider lily a wind-driven sway / Nov 2026 · Start ReComp to track meals and daily targets / Nov 2024 · Match résumés to jobs with NLP at ArchitWeb / Oct 2023 · Build a food ordering system in C++" width="100%"></picture></p>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/experience-dark.svg"><img src="profile/cards/experience-light.svg" alt="Education, experience, credentials and awards" width="100%"></picture></p>
 
-### 🌺 A red spider lily, rendered as living points
+<p align="center"><b>A red spider lily, rendered as living points</b><br><img src="red-spider-lily-preview.svg" alt="Animated red spider lily" width="720"><br><sub>A crimson point-cloud flower with a slow petal glow and softly pulsing pollen.</sub></p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/qaid-u/qaid-u/main/red-spider-lily-preview.svg" alt="Animated point-cloud rendering of the original red spider lily artwork" width="720"/>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Dart, Python, JavaScript, TypeScript, PHP, SQL, Flutter, React, Node.js, Express, FastAPI, Laravel, GraphQL, Supabase, Firebase, Git" width="100%"></picture></p>
 
-<sub style="color:#b84050">A crimson point-cloud flower with a slow petal glow and softly pulsing pollen.</sub>
+<details><summary>More tools</summary>
 
-### 🧑‍💻 About me
+PostgreSQL · MongoDB · Azure · AWS · Gemini API · spaCy · Hugging Face · GitHub Actions · Postman · Claude Code
 
-- 🎓 Bachelor of IT (Hons) at **Universiti Tun Hussein Onn Malaysia** — CGPA **3.81**
-- 🔭 Currently building **PENJAGA**, an AI-assisted security operations platform for the Johor State Secretary's Office
-- 🌟 Software Developer (Job on Campus) on **S.T.A.R.** — a Flutter + React talent & award readiness system with Gemini AI advising
-- 🛠️ Ex-Back End Developer Intern @ **ArchitWeb** — built **ResumeMatch AI** (SpaCy + Hugging Face + Gemini)
-- 👥 Member of **SelaDevs**, the UTHM developer collective
-- 📜 **CompTIA Data+** · **Azure Fundamentals** · SAS Viya ML · AWS Cendekiawan
-- 🏆 Silver @ IUIC 2026 (VERDARA) · Silver @ AIoTIE 2026 · Bronze @ Pitching with Alumni UTeM 2026
+</details>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="384 Commits, 24 PRs, 0 Issues, 1 Stars, 11 Repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Public repository languages by byte size · TypeScript, JavaScript, Python, Dart, Other" width="49%"></picture></p>
 
-### 🛠️ Tech stack
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="415 contributions · current streak 5 days · longest 7 days · 2025-12-14 / 2026-12-15" width="100%"></picture></p>
 
-**Languages**<br/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" alt="Selected projects with demo videos and screenshots" width="100%"></picture></p>
 
-**Frameworks**<br/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white"/>
+<p align="center"><a href="https://github.com/qaid-u/penjaga-security-operations-management"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><img src="profile/cards/project-0-light.svg" alt="PENJAGA · Security operations platform with role-based workflows, local NLP risk scoring and a 3D building command centre." width="49%"></picture></a> <a href="https://github.com/qaid-u/ContextForgeQ"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="ContextForgeQ · Offline document workspace for local conversion, mapped review, OCR, block selection and portable export." width="49%"></picture></a></p>
 
-**Databases & Cloud**<br/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
+<p align="center"><b>PENJAGA</b> · <a href="https://github.com/qaid-u/qaid-u/blob/main/profile/media/penjaga-demo.mp4">Video</a> / <a href="https://github.com/qaid-u/penjaga-security-operations-management/tree/main/docs/academic/psm/evidence">Screenshots</a> &nbsp; · &nbsp; <b>ContextForgeQ</b> · <a href="https://github.com/qaid-u/qaid-u/blob/main/profile/media/contextforgeq-demo.mp4">Video</a> / <a href="https://github.com/qaid-u/ContextForgeQ/tree/main/outputs">Screenshots</a></p>
 
-**AI & Tools**<br/>
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white"/>
+<p align="center"><a href="https://github.com/qaid-u/X_Snaps"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="SNAP//REALITY · Switch between 20 GPU webcam effects with a finger snap and stream through OBS." width="49%"></picture></a> <a href="https://github.com/qaid-u/GLYPH-Studio-ASCII-Art-Motion-Creator"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="GLYPH Studio · Local-first ASCII art and animation editor with browser-based effects, canvas tools and export workflows." width="49%"></picture></a></p>
 
----
+<p align="center"><b>SNAP//REALITY</b> · <a href="https://github.com/qaid-u/X_Snaps/blob/main/artifacts/SnapReality-Showcase.mp4">Video</a> / <a href="https://github.com/qaid-u/X_Snaps/tree/main/artifacts/stage2">Screenshots</a> &nbsp; · &nbsp; <b>GLYPH Studio</b> · <a href="https://github.com/qaid-u/qaid-u/blob/main/profile/media/glyph-studio-demo.mp4">Video</a> / <a href="https://github.com/qaid-u/GLYPH-Studio-ASCII-Art-Motion-Creator/tree/main/docs">Screenshots</a></p>
 
-### 🚀 Featured projects
+<details><summary>All project notes</summary>
 
-<p align="center">
-  <a href="#penjaga">🏛️ PENJAGA</a> ·
-  <a href="#glyph-studio">✳️ GLYPH Studio</a> ·
-  <a href="#mystyle-ai-private-closet">👗 MyStyle AI</a> ·
-  <a href="#resume-match-ai">🧠 ResumeMatch AI</a> ·
-  <a href="#all-projects">Browse all projects ↓</a>
-</p>
-
-<p align="center">
-  <a href="https://penjaga-security-preview.vercel.app"><img src="https://img.shields.io/badge/Explore-PENJAGA%20Preview-7c3aed?style=for-the-badge" alt="Explore PENJAGA preview"/></a>
-  <a href="https://glyph-studio-vercel.vercel.app"><img src="https://img.shields.io/badge/Try-GLYPH%20Studio-0891b2?style=for-the-badge" alt="Try GLYPH Studio"/></a>
-  <a href="https://mystyle-ai-three.vercel.app/"><img src="https://img.shields.io/badge/Try-MyStyle%20AI-059669?style=for-the-badge" alt="Try MyStyle AI"/></a>
-</p>
-
-<sub>Choose a featured project to jump to its live demo or source. Expand the project entries below for details.</sub>
-
-### 🚀 All projects
-
-<a id="all-projects"></a>
-
-<details open>
+<details>
 <summary><b>1. PENJAGA</b> — 🏛️ real client · flagship</summary>
 <br/>
 
@@ -104,7 +42,7 @@ AI-assisted security operations platform for the Johor State Secretary's Office:
 
 </details>
 
-<details open>
+<details>
 <summary><b>2. RumahMampu</b> — 🏘️ data engineering · in progress</summary>
 <br/>
 
@@ -116,7 +54,7 @@ Asks whether resale homes in Kuala Lumpur, Putrajaya and Selangor are still affo
 
 </details>
 
-<details open>
+<details>
 <summary><b>3. IT Service Insights</b> — 📊 analytics + AI evaluation</summary>
 <br/>
 
@@ -184,7 +122,7 @@ Personal food-logging app: daily targets, meal drafts from a description or phot
 
 **Stack:** React · TypeScript · Tailwind · FastAPI · Supabase Postgres · Gemini
 
-🔒 Private repository
+[📂 Source code](https://github.com/qaid-u/ReCompDaily)
 
 </details>
 
@@ -236,14 +174,10 @@ Console-based food ordering system, one of my first projects.
 
 </details>
 
----
+</details>
 
-### 📊 GitHub stats
+<p align="center"><a href="https://github.com/qaid-u"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img src="profile/cards/link-0-light.svg" alt="GitHub" width="23%"></picture></a> <a href="https://www.linkedin.com/in/muhammad-qaid-uqail-bin-khairul-anuar-349a941a0/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="LinkedIn" width="23%"></picture></a> <a href="https://github.com/qaid-u?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="Repositories" width="23%"></picture></a> <a href="https://github.com/qaid-u?tab=stars"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Stars" width="23%"></picture></a></p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=qaid-u&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main · Everything up-to-date" width="100%"></picture></p>
 
----
-
-<p align="center"><i>Open to internships & collaborations — reach me on <a href="https://www.linkedin.com/in/muhammad-qaid-uqail-bin-khairul-anuar-349a941a0/">LinkedIn</a>.</i></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=qaid-u&amp;style=flat-square&amp;color=9A0B10&amp;label=Profile+views" alt="Profile views"></p>
