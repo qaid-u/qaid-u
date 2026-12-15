@@ -14,9 +14,9 @@ PostgreSQL · MongoDB · Azure · AWS · Gemini API · spaCy · Hugging Face · 
 
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="384 Commits, 24 PRs, 0 Issues, 1 Stars, 11 Repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Public repository languages by byte size · TypeScript, JavaScript, Python, Dart, Other" width="49%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="387 Commits, 24 PRs, 0 Issues, 1 Stars, 12 Repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Public repository languages by byte size · HTML, TypeScript, JavaScript, Python, Other" width="49%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="415 contributions · current streak 5 days · longest 7 days · 2025-12-14 / 2026-12-15" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="419 contributions · current streak 5 days · longest 7 days · 2025-12-14 / 2026-12-15" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" alt="Selected projects with demo videos and screenshots" width="100%"></picture></p>
 
