@@ -212,8 +212,8 @@ for(const dark of [false,true]){
  })
  await save('streak',1280,328,d.total+' contributions · current streak '+current.length+' days · longest '+longest.length+' days · '+period,'',true)
  const featured=c.projects.filter(p=>p.video&&p.screens).slice(0,4)
- title('Selected projects',1280,'Video demos + screenshots')
- await save('projects',1280,88,'Selected projects with demo videos and screenshots')
+ title('Selected projects',1280,'Screenshots and source repositories')
+ await save('projects',1280,88,'Selected projects with screenshots and source repositories')
  for(const [i,p] of featured.entries()){
   t(33,62,'0'+(i+1),24,red,70)
   t(87,63,p.name,32,fg,120)
@@ -264,8 +264,7 @@ function layout(mode){
   items.push(row(...pair.map((p,j)=>'project-'+(i+j))))
   items.push('<p align="center">'+pair.map(p=>{
    const root='https://github.com/'+c.username+'/'+p.repo
-   const videoRoot=p.video.startsWith('profile/')?'https://github.com/'+c.username+'/'+c.username:root
-   return `<b>${esc(p.name)}</b> · <a href="${videoRoot}/blob/main/${p.video}">Video</a> / <a href="${root}/tree/main/${p.screens}">Screenshots</a>`
+   return `<b>${esc(p.name)}</b> · <a href="${root}/tree/main/${p.screens}">Screenshots</a>`
   }).join(' &nbsp; · &nbsp; ')+'</p>')
  }
  const notes=c.archive.join('\n\n')
