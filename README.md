@@ -16,7 +16,7 @@ PostgreSQL · MongoDB · Azure · AWS · Gemini API · spaCy · Hugging Face · 
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="405 Commits, 28 PRs, 0 Issues, 1 Stars, 12 Repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Public repository languages by byte size · HTML, TypeScript, JavaScript, Python, Other" width="49%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="441 contributions · current streak 6 days · longest 7 days · 2025-12-14 / 2026-12-17" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="441 contributions · current streak 0 days · longest 7 days · 2025-12-14 / 2026-12-18" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" alt="Selected projects with screenshots and source repositories" width="100%"></picture></p>
 
